@@ -1,0 +1,20 @@
+{
+  "name": "STARTEC",
+  "short_name": "STARTEC",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#003893",
+  "icons": [
+    {
+      "src": "https://cloudinary.com",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cloudinary.com",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
