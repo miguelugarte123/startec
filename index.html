@@ -24,15 +24,10 @@
   </style>
 </head>
 <body>
+  <iframe src="https://script.google.com/macros/s/AKfycbzquVeYWeztlZIqseEC1DO7vHKMLSwIsIilOmfmybz4KgfIB7Y6_2n5RNQw5ajYFqlH/exec" allow="camera; microphone; geolocation"></iframe>
   <script>
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('sw.js').then(() => {
-        window.location.replace("https://script.google.com/macros/s/AKfycbzquVeYWeztlZIqseEC1DO7vHKMLSwIsIilOmfmybz4KgfIB7Y6_2n5RNQw5ajYFqlH/exec");
-      }).catch(() => {
-        window.location.replace("https://script.google.com/macros/s/AKfycbzquVeYWeztlZIqseEC1DO7vHKMLSwIsIilOmfmybz4KgfIB7Y6_2n5RNQw5ajYFqlH/exec");
-      });
-    } else {
-      window.location.replace("https://script.google.com/macros/s/AKfycbzquVeYWeztlZIqseEC1DO7vHKMLSwIsIilOmfmybz4KgfIB7Y6_2n5RNQw5ajYFqlH/exec");
+      navigator.serviceWorker.register('sw.js');
     }
   </script>
 </body>
