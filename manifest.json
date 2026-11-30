@@ -7,12 +7,12 @@
   "theme_color": "#003893",
   "icons": [
     {
-      "src": "https://cloudinary.com",
+      "src": "https://res.cloudinary.com/heae31je/image/upload/v1795149727/file_000000009cf8820ebf8978cc73c75415_edit_741403128952957.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "https://cloudinary.com",
+      "src": "https://res.cloudinary.com/heae31je/image/upload/v1795149727/file_000000009cf8820ebf8978cc73c75415_edit_741403128952957.png",
       "sizes": "512x512",
       "type": "image/png"
     }
