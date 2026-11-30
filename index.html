@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>STARTEC</title>
+  
+  <!-- Manifiesto para instalar como App en Android y PC -->
+  <link rel="manifest" href="manifest.json">
+  
+  <!-- Iconos para navegadores y dispositivos Apple (iOS) -->
+  <link rel="icon" type="image/png" href="https://res.cloudinary.com/heae31je/image/upload/v1795149727/file_000000009cf8820ebf8978cc73c75415_edit_741403128952957.png">
+  <link rel="apple-touch-icon" href="https://res.cloudinary.com/heae31je/image/upload/v1795149727/file_000000009cf8820ebf8978cc73c75415_edit_741403128952957.png">
+  
+  <!-- Color de la barra superior en móviles -->
+  <meta name="theme-color" content="#003893">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="STARTEC">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { width: 100%; height: 100%; background-color: #ffffff; text-align: center;}
+  </style>
+</head>
+<body>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js').then(() => {
+        window.location.replace("https://script.google.com/macros/s/AKfycbzquVeYWeztlZIqseEC1DO7vHKMLSwIsIilOmfmybz4KgfIB7Y6_2n5RNQw5ajYFqlH/exec");
+      }).catch(() => {
+        window.location.replace("https://script.google.com/macros/s/AKfycbzquVeYWeztlZIqseEC1DO7vHKMLSwIsIilOmfmybz4KgfIB7Y6_2n5RNQw5ajYFqlH/exec");
+      });
+    } else {
+      window.location.replace("https://script.google.com/macros/s/AKfycbzquVeYWeztlZIqseEC1DO7vHKMLSwIsIilOmfmybz4KgfIB7Y6_2n5RNQw5ajYFqlH/exec");
+    }
+  </script>
+</body>
+</html>
